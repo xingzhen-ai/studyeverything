@@ -1,0 +1,4 @@
+interface:
+  display_name: "StudyEverything"
+  short_description: "用导学、授课、陪练、考核、项目和文献压缩法学习任意领域。"
+  default_prompt: "使用 $studyeverything 带我学习这个领域。请先识别本地或我提供的资料，再建立核心心智模型、关键分歧和诊断题，并根据我的回答纠错验收。"
